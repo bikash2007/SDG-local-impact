@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>SDG 3 Local Health Tracker — Golfutar, Budhanilkantha-8</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+    <header class="site-header">
+        <nav class="nav" aria-label="Primary">
+            <a class="brand" href="#top">SDG 3 Golfutar</a>
+            <ul class="nav-links">
+                <li><a href="#overview">Overview</a></li>
+                <li><a href="#records">Records</a></li>
+                <li><a href="#report">Report / Update</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="top" class="container">
+        <section id="overview" class="overview">
+            <h1>SDG 3: Good Health Access in Golfutar (Budhanilkantha-8)</h1>
+            <p>
+                Residents around Golfutar rely on a mix of public health posts, private clinics, and
+                pharmacies. Medicine availability, doctor coverage, and transparent starting fees matter
+                when someone needs care fast.
+            </p>
+            <p class="source-note">
+                Context: Local citizen reports and public directory listings compiled for BIT60124
+                (verify unconfirmed fees and hours before viva).
+            </p>
+        </section>
+
+        <section class="summary-panel" aria-live="polite">
+            <h2>Live Summary</h2>
+            <div id="summary-stats" class="summary-grid"></div>
+        </section>
+
+        <section class="controls" aria-label="Search, filter, and sort">
+            <div class="control-group">
+                <label for="search-input">Search</label>
+                <input id="search-input" type="search" placeholder="Name, ward, services, notes..." />
+            </div>
+
+            <div class="control-group">
+                <label for="category-filter">Category</label>
+                <select id="category-filter">
+                    <option value="all">All categories</option>
+                    <option value="health-post">Health post</option>
+                    <option value="clinic">Clinic</option>
+                    <option value="pharmacy">Pharmacy</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="sort-select">Sort by fee (NPR)</label>
+                <select id="sort-select">
+                    <option value="default">Default order</option>
+                    <option value="asc">Lowest first</option>
+                    <option value="desc">Highest first</option>
+                </select>
+            </div>
+
+            <div class="control-group">
+                <label for="fav-only">Saved</label>
+                <button id="fav-only" type="button" aria-pressed="false">Show favourites only</button>
+            </div>
+        </section>
+
+        <section id="records" aria-label="Local health records">
+            <div id="status-message" class="status-message" role="status"></div>
+            <div id="cards-grid" class="cards-grid"></div>
+        </section>
+
+        <section id="report" class="form-section">
+            <h2>Report a New Place or Update</h2>
+            <form id="record-form" novalidate>
+                <div class="field">
+                    <label for="name-input">Facility name *</label>
+                    <input id="name-input" name="name" type="text" required />
+                    <span class="error-msg" data-for="name"></span>
+                </div>
+
+                <div class="field">
+                    <label for="ward-input">Ward / tole *</label>
+                    <input id="ward-input" name="ward" type="text" required />
+                    <span class="error-msg" data-for="ward"></span>
+                </div>
+
+                <div class="field">
+                    <label for="category-input">Category *</label>
+                    <select id="category-input" name="category" required>
+                        <option value="">Choose one</option>
+                        <option value="health-post">Health post</option>
+                        <option value="clinic">Clinic</option>
+                        <option value="pharmacy">Pharmacy</option>
+                    </select>
+                    <span class="error-msg" data-for="category"></span>
+                </div>
+
+                <div class="field">
+                    <label for="fee-input">Starting fee / consultation (NPR) *</label>
+                    <input id="fee-input" name="fee" type="number" min="0" step="1" required />
+                    <span class="error-msg" data-for="fee"></span>
+                </div>
+
+                <div class="field">
+                    <label for="hours-input">Open hours *</label>
+                    <input id="hours-input" name="openHours" type="text" required />
+                    <span class="error-msg" data-for="openHours"></span>
+                </div>
+
+                <div class="field">
+                    <label for="services-input">Services *</label>
+                    <input id="services-input" name="services" type="text" required />
+                    <span class="error-msg" data-for="services"></span>
+                </div>
+
+                <div class="field">
+                    <label for="notes-input">Notes</label>
+                    <input id="notes-input" name="notes" type="text" />
+                    <span class="error-msg" data-for="notes"></span>
+                </div>
+
+                <button type="submit">Add record</button>
+            </form>
+        </section>
+    </main>
+
+    <footer class="site-footer">
+        <p>Bikash Bhandari · BIT 3rd Sem (Ubuntu) · BIT60124 Assignment 1 (SDG 3)</p>
+    </footer>
+
+    <script src="script.js" defer></script>
+</body>
+
+</html>

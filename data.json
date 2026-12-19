@@ -1,0 +1,167 @@
+[
+  {
+    "id": "sdg3-01",
+    "name": "Mahankal Health Post",
+    "ward": "Golfutar, Budhanilkantha-8",
+    "category": "health-post",
+    "consultationOrFeeNpr": 0,
+    "openHours": "10:00 AM - 4:00 PM",
+    "services": "Basic health post services",
+    "lastChecked": "2026-12-19",
+    "notes": "Citizen/friend report; shortage of medicine and qualified doctors"
+  },
+  {
+    "id": "sdg3-02",
+    "name": "OM Pharmacy",
+    "ward": "Golfutar Main Road, Budhanilkantha-8",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 10,
+    "openHours": "7:00 AM - 8:00 PM",
+    "services": "Pharmacy medicines",
+    "lastChecked": "2026-08-19",
+    "notes": "Old Golfutar pharmacy; experienced doctor; prices ~10 to 60,000 NPR; checked ~4 months ago"
+  },
+  {
+    "id": "sdg3-03",
+    "name": "Nirupa Pharmacy",
+    "ward": "Golfutar Height, Budhanilkantha-8",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 10,
+    "openHours": "7:00 AM - 8:00 PM",
+    "services": "Pharmacy medicines",
+    "lastChecked": "2026-12-05",
+    "notes": "Prices ~10 to 60,000 NPR; checked ~2 weeks ago"
+  },
+  {
+    "id": "sdg3-04",
+    "name": "Acharya Pet Shop & Vet Clinic",
+    "ward": "Golfutar, Budhanilkantha-8",
+    "category": "clinic",
+    "consultationOrFeeNpr": 500,
+    "openHours": "8:00 AM - 9:00 PM",
+    "services": "Veterinary care and pet supplies",
+    "lastChecked": "2026-12-19",
+    "notes": "Citizen report; fee starting from NPR 500"
+  },
+  {
+    "id": "sdg3-05",
+    "name": "DI Skin Hospital And Referral Center",
+    "ward": "Golphutar Sadak, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Dermatology and referral care",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-06",
+    "name": "Golfutar Eye Hospital",
+    "ward": "Golfutar Main Sadak, Budhanilkantha-8",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Eye care",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing near Ward 8 office; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-07",
+    "name": "Kathmandu Netralaya",
+    "ward": "Golfutar Sadak, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Eye clinic",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-08",
+    "name": "OM Namah Shivay Pharma",
+    "ward": "Golfutar Sadak, Budhanilkantha",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Pharmacy",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-09",
+    "name": "Dep Medical Dental Clinic",
+    "ward": "Golfutar Residential Road, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Medical and dental clinic",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-10",
+    "name": "Happydent Dental Service Center Pvt. Ltd.",
+    "ward": "Golphutar Main Sadak, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Dental services",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-11",
+    "name": "Icon Dental",
+    "ward": "Golphutar Main Sadak, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Dental care",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-12",
+    "name": "Al Sifa Pharmacy",
+    "ward": "Golfutar Residential Road, Budhanilkantha",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Pharmacy",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-13",
+    "name": "Homes Pharmacy",
+    "ward": "Golfutar Residential Road, Budhanilkantha",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Pharmacy",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-14",
+    "name": "Pradip Medical",
+    "ward": "Golfutar Residential Road, Budhanilkantha",
+    "category": "pharmacy",
+    "consultationOrFeeNpr": 0,
+    "openHours": "Verify on-site",
+    "services": "Medical / pharmacy",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; fee and live hours not verified"
+  },
+  {
+    "id": "sdg3-15",
+    "name": "Budhanilkantha Medical Center",
+    "ward": "Golfutar Main Road, Budhanilkantha",
+    "category": "clinic",
+    "consultationOrFeeNpr": 0,
+    "openHours": "6:00 AM - 9:00 PM",
+    "services": "OPD, lab/blood tests, pharmacy",
+    "lastChecked": "2026-12-19",
+    "notes": "Public directory listing; consultation fee not verified"
+  }
+]
